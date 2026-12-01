@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ULinkAD",
-            url: "https://github.com/binhalomobi/ULinkAD-ios/releases/download/2.0.3/ULinkAD-2.0.3.zip",
-            checksum: "940b9a954d3e6b97007685215c282fa49c9afee9ea0fb8f337919df05db69082"
+            url: "https://github.com/binhalomobi/ULinkAD-ios/releases/download/2.0.4/ULinkAD-2.0.4.zip",
+            checksum: "3eed685e20d9c4df9ba54b08ed98cd5158038a0e798b5a2538d5aabf3497d5cc"
         )
     ]
 )
